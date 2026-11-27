@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All-in-One Vorschau · Tierbetreuung Krefeld</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #111317; color: #F3F4F6; padding: 28px 18px 64px; line-height: 1.5; }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  .top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; padding-bottom: 20px; border-bottom: 1px solid rgba(255,255,255,0.12); margin-bottom: 20px; }
+  h1 { font-size: clamp(22px, 3vw, 32px); font-weight: 800; letter-spacing: -0.02em; }
+  .sub { font-size: 14px; color: #9CA3AF; margin-top: 4px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 8px; font-size: 13px; font-weight: 600; text-decoration: none; cursor: pointer; border: 0; }
+  .btn-red { background: #C81E24; color: #FFFFFF; }
+  .btn-red:hover { background: #A5161B; }
+  .btn-ghost { background: rgba(255,255,255,0.08); color: #F3F4F6; border: 1px solid rgba(255,255,255,0.16); }
+  .btn-ghost:hover { background: rgba(255,255,255,0.14); }
+  .facts { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+  .fact { background: #1A1E24; border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 8px 14px; font-size: 13px; color: #E5E7EB; }
+  .fact-ok { border-color: rgba(34,197,94,0.35); color: #86EFAC; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+  .tab { padding: 9px 16px; border-radius: 8px; font-size: 13px; font-weight: 600; background: #1A1E24; color: #D1D5DB; border: 1px solid rgba(255,255,255,0.12); cursor: pointer; }
+  .tab.active { background: #C81E24; color: #FFFFFF; border-color: #C81E24; }
+  .panel { display: none; }
+  .panel.active { display: block; }
+  .card { background: #1A1E24; border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; overflow: hidden; margin-bottom: 24px; }
+  .card img { width: 100%; height: auto; display: block; }
+  .card-bar { padding: 14px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 14px; color: #D1D5DB; }
+  .card-bar a { color: #FCA5A5; text-decoration: none; font-weight: 600; }
+  .live-toolbar { display: flex; align-items: center; justify-content: space-between; padding: 12px 18px; background: #181B21; border-bottom: 1px solid rgba(255,255,255,0.08); gap: 12px; flex-wrap: wrap; }
+  .live-frame-wrap { display: flex; justify-content: center; background: #0D0F13; padding: 16px; }
+  iframe { width: 100%; height: 760px; border: 0; border-radius: 10px; background: #FFFFFF; transition: width 0.25s ease; }
+  iframe.mobile-mode { width: 390px; border: 8px solid #2A2F38; border-radius: 36px; }
+</style></head>
+<body><div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Tierbetreuung Krefeld — All-in-One Vorschau</h1>
+      <div class="sub">Persönlich, nah und ohne Massenabfertigung · Krefeld & Umgebung</div>
+    </div>
+    <div class="actions">
+      <a class="btn btn-red" href="./" target="_blank">Live-Seite im Vollbild öffnen</a>
+      <a class="btn btn-ghost" href="./mockup_desktop_mobile.png" download>Hero-PNG laden</a>
+      <a class="btn btn-ghost" href="./mockup_uebersicht.png" download>Übersicht-PNG laden</a>
+      
+    </div>
+  </header>
+
+  <div class="facts">
+    <span class="fact fact-ok">Impeccable-Audit: 0 Warnungen · 0 externe Requests</span>
+    <span class="fact">100% Fester Ansprechpartner</span><span class="fact">Kurze Wege & pünktlich</span><span class="fact">Direkt ohne Portalgebühren</span>
+  </div>
+
+  <div class="tabs" role="tablist">
+    <button type="button" class="tab active" data-tab="all">Alles auf einen Blick</button>
+    <button type="button" class="tab" data-tab="live">Interaktive Live-Seite testen</button>
+  </div>
+
+  <div id="panel-all" class="panel active">
+    <section class="card">
+      <img src="./mockup_desktop_mobile.png" alt="Desktop und Mobil Mockup Tierbetreuung Krefeld" />
+      <div class="card-bar">
+        <span><strong>01 · Desktop &amp; Mobil</strong> — Startseite auf Laptop und Smartphone</span>
+        <a href="./mockup_desktop_mobile.png" target="_blank">Originalgröße (1920 × 1080)</a>
+      </div>
+    </section>
+    <section class="card">
+      <img src="./mockup_uebersicht.png" alt="Seitenaufbau Übersicht Tierbetreuung Krefeld" />
+      <div class="card-bar">
+        <span><strong>02 · Seitenaufbau</strong> — Alle Hauptsektionen auf einen Blick</span>
+        <a href="./mockup_uebersicht.png" target="_blank">Originalgröße (1920 × 1080)</a>
+      </div>
+    </section>
+  </div>
+
+  <div id="panel-live" class="panel">
+    <section class="card">
+      <div class="live-toolbar">
+        <span style="font-size:13px;color:#D1D5DB;">Direkt klickbare Live-Vorschau (tierbetreuung-krefeld)</span>
+        <div class="actions">
+          <button type="button" class="btn btn-ghost" id="btn-desktop">Desktop</button>
+          <button type="button" class="btn btn-ghost" id="btn-mobile">Smartphone (390px)</button>
+        </div>
+      </div>
+      <div class="live-frame-wrap">
+        <iframe id="live-iframe" src="./index.html" title="Live-Vorschau Tierbetreuung Krefeld"></iframe>
+      </div>
+    </section>
+  </div>
+</div>
+<script>
+  document.querySelectorAll('.tab').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('panel-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+  const frame = document.getElementById('live-iframe');
+  document.getElementById('btn-desktop').addEventListener('click', () => frame.classList.remove('mobile-mode'));
+  document.getElementById('btn-mobile').addEventListener('click', () => frame.classList.add('mobile-mode'));
+</script>
+</body></html>
